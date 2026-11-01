@@ -493,7 +493,7 @@ function getSprintNumber(){
             sprintNumber = 24;
             break;
         case "Сдача проекта":  // новые тесты
-            sprintNumber = 4;
+            sprintNumber = 19;
             break;
     }
     return sprintNumber
