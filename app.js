@@ -492,6 +492,9 @@ function getSprintNumber(){
         case "Финальный проект спринта: отчёт в Яндекс Диск для QRKot":
             sprintNumber = 24;
             break;
+        case "Сдача проекта":  // новые тесты
+            sprintNumber = 4;
+            break;
     }
     return sprintNumber
 }
