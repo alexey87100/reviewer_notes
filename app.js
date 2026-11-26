@@ -387,6 +387,9 @@ function getSprintNumber(){
         case "Финальный проект спринта: деплой бота":
             sprintNumber = 6;
             break;
+        case "Сдача проекта Бот-ассистент":  // новый бот
+            sprintNumber = 6;
+            break;
         case "Проект спринта: CRUD для Yatube":
             sprintNumber = 7;
             break;
